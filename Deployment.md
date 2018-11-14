@@ -40,6 +40,7 @@ Try to login:
 
 Github page: https://github.com/geoenvo/cbfews/
 
-
+# Add User
+adduser "username"
 
 
