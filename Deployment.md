@@ -89,27 +89,27 @@ $myDBname="kalikatir";
 check url
 
 # Setup MQTT Client
-Rename /cbfews/mqtt/kalikatir_mqtt_sub.py --> /cbfews/mqtt/kalikatir_mqtt_sub.py.orig
+> Rename /cbfews/mqtt/kalikatir_mqtt_sub.py --> /cbfews/mqtt/kalikatir_mqtt_sub.py.orig
 
-Rename /cbfews/mqtt/kalikatir_send_alarm.py --> /cbfews/mqtt/kalikatir_send_alarm.py.orig
+> Rename /cbfews/mqtt/kalikatir_send_alarm.py --> /cbfews/mqtt/kalikatir_send_alarm.py.orig
 
-Edit /cbfews/mqtt/kalikatir_mqtt_sub.py
+> Edit /cbfews/mqtt/kalikatir_mqtt_sub.py
 
-broker = 'broker_host'
+> broker = 'broker_host'
 
-broker_topic = 'topicname'
+> broker_topic = 'topicname'
 
-mysql_username = 'username'
+> mysql_username = 'username'
 
-mysql_passwd = 'password'
+> mysql_passwd = 'password'
 
-mysql_db = 'dbname
+> mysql_db = 'dbname
 
-mqttc.reinitialise(client_id="CLIENT_ID", clean_session=True, userdata=None)
+> mqttc.reinitialise(client_id="CLIENT_ID", clean_session=True, userdata=None)
 
 Client ID must be unique
 
-mqttc.username_pw_set("username", password="password")
+> mqttc.username_pw_set("username", password="password")
 
 Broker host unsername and password
 
