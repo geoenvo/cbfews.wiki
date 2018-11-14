@@ -113,3 +113,7 @@ Client ID must be unique
 
 Broker host unsername and password
 
+# Add cronjob
+crontab -e
+*/5 * * * * /bin/bash /home/geo/cbfews/cbfews/mqtt/handler.sh
+run handler every 5 minutes
