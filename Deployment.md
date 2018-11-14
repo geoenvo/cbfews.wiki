@@ -34,11 +34,25 @@ Try to login:
 
 > sudo apt-get install mosquitto
 
+> sudo apt-get install mosquitto-clients
+
 > sudo apt-get install python-pip python-dev build-essential 
+
+> sudo apt-get install libmysqlclient-dev
 
 > sudo pip install --upgrade pip 
 
+> sudo pip install requests
+
 > sudo pip install paho-mqtt
+
+> sudo pip install MySQL-python
+
+Test Mosquitto client
+> mosquitto_sub -h [host] -p 1883 -u [username] -P [pass] -t [topic_name]
+
+Create Mosquitto user and password
+> sudo mosquitto_passwd -c /etc/mosquitto/passwd [username]
 
 # Get Source Code
 
@@ -74,7 +88,16 @@ $myDBname="kalikatir";
 
 check url
 
-
-
-
-
+# Setup MQTT Client
+Rename /cbfews/mqtt/kalikatir_mqtt_sub.py --> /cbfews/mqtt/kalikatir_mqtt_sub.py.orig
+Rename /cbfews/mqtt/kalikatir_send_alarm.py --> /cbfews/mqtt/kalikatir_send_alarm.py.orig
+Edit /cbfews/mqtt/kalikatir_mqtt_sub.py
+broker = 'broker_host'
+broker_topic = 'topicname'
+mysql_username = 'username'
+mysql_passwd = 'password'
+mysql_db = 'dbname
+mqttc.reinitialise(client_id="CLIENT_ID", clean_session=True, userdata=None)
+Client ID must be unique
+mqttc.username_pw_set("username", password="password")
+Broker host unsername and password
